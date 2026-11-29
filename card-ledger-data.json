@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-11-27T16:00:00+05:30",
+  "updatedAt": "2026-11-29T22:33:00+05:30",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -5809,6 +5809,16 @@
       "amount": 20,
       "date": "2026-11-24",
       "note": "₹20 cashback earned for HDFC MoneyBack+ bill payment via Kotak app"
+    },
+    {
+      "id": "jupiter-edge-kotak-cashback-4-27-20261127",
+      "date": "2026-11-27",
+      "amount": 4.27,
+      "card": "Jupiter Edge+",
+      "cardId": "vkkef24j",
+      "note": "Cashback earned on ₹427 Jupiter Edge+ repayment via Kotak app",
+      "platform": "Kotak app",
+      "type": "cashback"
     }
   ],
   "dueBills": [],
