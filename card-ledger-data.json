@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-06T12:26:00+05:30",
+  "updatedAt": "2026-12-06T19:29:00+05:30",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -532,6 +532,20 @@
           "note": "Cup Wheel",
           "category": "Other",
           "platform": "Cup Wheel",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-hunkal-75-20261206",
+          "type": "txn",
+          "date": "2026-12-06",
+          "amount": 75,
+          "note": "Hunkal",
+          "category": "Food & Dining",
+          "platform": "Hunkal",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
           "surchargeAmount": null,
@@ -5398,6 +5412,20 @@
       "note": "Cup Wheel",
       "category": "Other",
       "platform": "Cup Wheel",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-hunkal-75-20261206",
+      "type": "txn",
+      "date": "2026-12-06",
+      "amount": 75,
+      "note": "Hunkal",
+      "category": "Food & Dining",
+      "platform": "Hunkal",
       "rewardRatePct": null,
       "rewardAmountOverride": null,
       "surchargeAmount": null,
