@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-11-29T22:33:00+05:30",
+  "updatedAt": "2026-12-06T12:26:00+05:30",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -518,6 +518,20 @@
           "note": "Slice Credit Card bill repayment via SuperMoney app",
           "category": "Card Repayment",
           "platform": "SuperMoney app",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-cup-wheel-160-20261206",
+          "type": "txn",
+          "date": "2026-12-06",
+          "amount": 160,
+          "note": "Cup Wheel",
+          "category": "Other",
+          "platform": "Cup Wheel",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
           "surchargeAmount": null,
@@ -5375,6 +5389,20 @@
       "surchargeAmount": null,
       "cardId": "vkkef24j",
       "card": "Jupiter Edge+"
+    },
+    {
+      "id": "slice-cup-wheel-160-20261206",
+      "type": "txn",
+      "date": "2026-12-06",
+      "amount": 160,
+      "note": "Cup Wheel",
+      "category": "Other",
+      "platform": "Cup Wheel",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
     }
   ],
   "cashback": [
