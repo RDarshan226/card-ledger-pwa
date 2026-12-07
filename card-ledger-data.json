@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-06T19:29:00+05:30",
+  "updatedAt": "2026-12-07T13:53:00+05:30",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -546,6 +546,20 @@
           "note": "Hunkal",
           "category": "Food & Dining",
           "platform": "Hunkal",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-feviqwik-5-20261207",
+          "type": "txn",
+          "date": "2026-12-07",
+          "amount": 5,
+          "note": "Fevi Kwik",
+          "category": "Shopping",
+          "platform": "",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
           "surchargeAmount": null,
@@ -5426,6 +5440,20 @@
       "note": "Hunkal",
       "category": "Food & Dining",
       "platform": "Hunkal",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-feviqwik-5-20261207",
+      "type": "txn",
+      "date": "2026-12-07",
+      "amount": 5,
+      "note": "Fevi Kwik",
+      "category": "Shopping",
+      "platform": "",
       "rewardRatePct": null,
       "rewardAmountOverride": null,
       "surchargeAmount": null,
