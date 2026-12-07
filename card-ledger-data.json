@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-07T13:53:00+05:30",
+  "updatedAt": "2026-12-07T19:53:00+05:30",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -842,6 +842,20 @@
           "note": "Amazon ICICI bill repayment",
           "category": "Card Repayment",
           "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "psw7cqxt",
+          "card": "Amazon ICICI"
+        },
+        {
+          "id": "amazon-icici-amazon-fresh-sunpure-171-20261207",
+          "type": "txn",
+          "date": "2026-12-07",
+          "amount": 171,
+          "note": "Sunpure",
+          "category": "Grocery",
+          "platform": "Amazon Fresh",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
           "surchargeAmount": null,
@@ -5459,6 +5473,20 @@
       "surchargeAmount": null,
       "cardId": "2jppy7kd",
       "card": "Slice Credit Card"
+    },
+    {
+      "id": "amazon-icici-amazon-fresh-sunpure-171-20261207",
+      "type": "txn",
+      "date": "2026-12-07",
+      "amount": 171,
+      "note": "Sunpure",
+      "category": "Grocery",
+      "platform": "Amazon Fresh",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "psw7cqxt",
+      "card": "Amazon ICICI"
     }
   ],
   "cashback": [
