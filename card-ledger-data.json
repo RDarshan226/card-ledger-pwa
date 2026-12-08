@@ -565,6 +565,20 @@
           "surchargeAmount": null,
           "cardId": "2jppy7kd",
           "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-nokia-battery-200-20261208",
+          "type": "txn",
+          "date": "2026-12-08",
+          "amount": 200,
+          "note": "Nokia Battery",
+          "category": "Electronics",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
         }
       ],
       "fee": {
@@ -5487,6 +5501,20 @@
       "surchargeAmount": null,
       "cardId": "psw7cqxt",
       "card": "Amazon ICICI"
+    },
+    {
+      "id": "slice-nokia-battery-200-20261208",
+      "type": "txn",
+      "date": "2026-12-08",
+      "amount": 200,
+      "note": "Nokia Battery",
+      "category": "Electronics",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
     }
   ],
   "cashback": [
