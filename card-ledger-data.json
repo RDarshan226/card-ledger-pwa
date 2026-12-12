@@ -1695,6 +1695,20 @@
           "rewardRatePct": null,
           "rewardAmountOverride": null,
           "surchargeAmount": null
+        },
+        {
+          "id": "bob-uni-rupay-paint-4550-20261212",
+          "type": "txn",
+          "date": "2026-12-12",
+          "amount": 4550,
+          "note": "Paint",
+          "category": "Home Improvement",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "owunlcjd",
+          "card": "BOB Uni GoldX (RuPay)"
         }
       ],
       "fee": {
@@ -5515,6 +5529,20 @@
       "surchargeAmount": null,
       "cardId": "2jppy7kd",
       "card": "Slice Credit Card"
+    },
+    {
+      "id": "bob-uni-rupay-paint-4550-20261212",
+      "type": "txn",
+      "date": "2026-12-12",
+      "amount": 4550,
+      "note": "Paint",
+      "category": "Home Improvement",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "owunlcjd",
+      "card": "BOB Uni GoldX (RuPay)"
     }
   ],
   "cashback": [
