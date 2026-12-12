@@ -1709,6 +1709,20 @@
           "surchargeAmount": null,
           "cardId": "owunlcjd",
           "card": "BOB Uni GoldX (RuPay)"
+        },
+        {
+          "id": "bob-uni-rupay-paint-820-20261212",
+          "type": "txn",
+          "date": "2026-12-12",
+          "amount": 820,
+          "note": "Paint",
+          "category": "Home Improvement",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "owunlcjd",
+          "card": "BOB Uni GoldX (RuPay)"
         }
       ],
       "fee": {
@@ -5535,6 +5549,20 @@
       "type": "txn",
       "date": "2026-12-12",
       "amount": 4550,
+      "note": "Paint",
+      "category": "Home Improvement",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "owunlcjd",
+      "card": "BOB Uni GoldX (RuPay)"
+    },
+    {
+      "id": "bob-uni-rupay-paint-820-20261212",
+      "type": "txn",
+      "date": "2026-12-12",
+      "amount": 820,
       "note": "Paint",
       "category": "Home Improvement",
       "platform": "",
