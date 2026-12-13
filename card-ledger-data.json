@@ -889,6 +889,16 @@
           "surchargeAmount": null,
           "cardId": "psw7cqxt",
           "card": "Amazon ICICI"
+        },
+        {
+          "id": "amazon-icici-amazon-fresh-159-20261213",
+          "type": "txn",
+          "cardId": "psw7cqxt",
+          "amount": 159,
+          "date": "2026-12-13",
+          "category": "Grocery",
+          "description": "Amazon Fresh",
+          "platform": "Amazon Fresh"
         }
       ],
       "fee": {
@@ -5627,6 +5637,16 @@
       "surchargeAmount": null,
       "cardId": "psw7cqxt",
       "card": "Amazon ICICI"
+    },
+    {
+      "id": "amazon-icici-amazon-fresh-159-20261213",
+      "type": "txn",
+      "cardId": "psw7cqxt",
+      "amount": 159,
+      "date": "2026-12-13",
+      "category": "Grocery",
+      "description": "Amazon Fresh",
+      "platform": "Amazon Fresh"
     }
   ],
   "cashback": [
