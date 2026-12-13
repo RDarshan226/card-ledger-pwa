@@ -6071,6 +6071,14 @@
       "note": "Cashback earned on ₹427 Jupiter Edge+ repayment via Kotak app",
       "platform": "Kotak app",
       "type": "cashback"
+    },
+    {
+      "id": "amazon-icici-cashback-used-16-20261213",
+      "type": "cashback",
+      "category": "Card Repayment Cashback",
+      "amount": 16,
+      "date": "2026-12-13",
+      "note": "Amazon ICICI cashback applied towards bill repayment"
     }
   ],
   "dueBills": [],
