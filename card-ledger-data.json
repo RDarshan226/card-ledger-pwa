@@ -875,6 +875,20 @@
           "surchargeAmount": null,
           "cardId": "psw7cqxt",
           "card": "Amazon ICICI"
+        },
+        {
+          "id": "amazon-icici-repay-171-cashback16-bank155-20261213",
+          "type": "repay",
+          "date": "2026-12-13",
+          "amount": 171,
+          "note": "Amazon ICICI due repayment; ₹16 paid using cashback and ₹155 from bank",
+          "category": "Card Repayment",
+          "platform": "Cashback + Bank",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "psw7cqxt",
+          "card": "Amazon ICICI"
         }
       ],
       "fee": {
@@ -5599,6 +5613,20 @@
       "surchargeAmount": null,
       "cardId": "owunlcjd",
       "card": "BOB Uni GoldX (RuPay)"
+    },
+    {
+      "id": "amazon-icici-repay-171-cashback16-bank155-20261213",
+      "type": "repay",
+      "date": "2026-12-13",
+      "amount": 171,
+      "note": "Amazon ICICI due repayment; ₹16 paid using cashback and ₹155 from bank",
+      "category": "Card Repayment",
+      "platform": "Cashback + Bank",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "psw7cqxt",
+      "card": "Amazon ICICI"
     }
   ],
   "cashback": [
