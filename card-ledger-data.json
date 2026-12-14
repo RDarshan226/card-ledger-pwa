@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-07T19:53:00+05:30",
+  "updatedAt": "2026-12-14T05:51:51.908Z",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -587,6 +587,20 @@
           "amount": 200,
           "note": "Nokia Battery",
           "category": "Electronics",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-parking-60-20261214",
+          "type": "txn",
+          "date": "2026-12-14",
+          "amount": 60,
+          "note": "Parking",
+          "category": "Transport",
           "platform": "",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
@@ -5675,6 +5689,20 @@
       "surchargeAmount": null,
       "cardId": "gd3rqdrd",
       "card": "IDFC Power+"
+    },
+    {
+      "id": "slice-parking-60-20261214",
+      "type": "txn",
+      "date": "2026-12-14",
+      "amount": 60,
+      "note": "Parking",
+      "category": "Transport",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
     }
   ],
   "cashback": [
