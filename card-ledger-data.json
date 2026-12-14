@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-14T05:51:51.908Z",
+  "updatedAt": "2026-12-14T06:37:15.901Z",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -248,11 +248,11 @@
           "card": "IDFC Power+"
         },
         {
-          "id": "idfc-powerplus-water-bill-523-provisional-20261213",
+          "id": "idfc-powerplus-water-bill-523-20261214",
           "type": "txn",
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "amount": 523,
-          "note": "Water bill payment (provisional entry; date to be updated)",
+          "note": "Water bill payment",
           "category": "Bills & Utilities",
           "platform": "",
           "rewardRatePct": null,
@@ -5677,11 +5677,11 @@
       "platform": "Amazon Fresh"
     },
     {
-      "id": "idfc-powerplus-water-bill-523-provisional-20261213",
+      "id": "idfc-powerplus-water-bill-523-20261214",
       "type": "txn",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "amount": 523,
-      "note": "Water bill payment (provisional entry; date to be updated)",
+      "note": "Water bill payment",
       "category": "Bills & Utilities",
       "platform": "",
       "rewardRatePct": null,
