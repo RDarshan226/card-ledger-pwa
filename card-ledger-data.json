@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-14T06:37:15.901Z",
+  "updatedAt": "2026-12-14T07:04:03.179Z",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -601,6 +601,20 @@
           "amount": 60,
           "note": "Parking",
           "category": "Transport",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-funtura-2000-20261214",
+          "type": "txn",
+          "date": "2026-12-14",
+          "amount": 2000,
+          "note": "Funtura",
+          "category": "Entertainment",
           "platform": "",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
@@ -5697,6 +5711,20 @@
       "amount": 60,
       "note": "Parking",
       "category": "Transport",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-funtura-2000-20261214",
+      "type": "txn",
+      "date": "2026-12-14",
+      "amount": 2000,
+      "note": "Funtura",
+      "category": "Entertainment",
       "platform": "",
       "rewardRatePct": null,
       "rewardAmountOverride": null,
