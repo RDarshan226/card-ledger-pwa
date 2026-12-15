@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-14T07:04:03.179Z",
+  "updatedAt": "2026-12-15T05:03:39.905Z",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -615,6 +615,20 @@
           "amount": 2000,
           "note": "Funtura",
           "category": "Entertainment",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-paint-870-20261215",
+          "type": "txn",
+          "date": "2026-12-15",
+          "amount": 870,
+          "note": "Paint",
+          "category": "Home Improvement",
           "platform": "",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
@@ -5725,6 +5739,20 @@
       "amount": 2000,
       "note": "Funtura",
       "category": "Entertainment",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-paint-870-20261215",
+      "type": "txn",
+      "date": "2026-12-15",
+      "amount": 870,
+      "note": "Paint",
+      "category": "Home Improvement",
       "platform": "",
       "rewardRatePct": null,
       "rewardAmountOverride": null,
