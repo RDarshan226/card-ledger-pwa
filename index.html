@@ -1985,7 +1985,8 @@ function renderLedger(){
     const signedEntry=e=>{
       const amount=Number(e.amount)||0;
       if(e.type==='txn')return amount;
-      if(e.type==='refund'||e.type==='repay')return -amount;
+      if(e.type==='refund')return -amount;
+       if(e.type==='repay')return 0;
       return 0;
     };
     const addSnapshot=(key,card,cutoff,previousCutoff)=>{
