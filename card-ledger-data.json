@@ -663,6 +663,20 @@
           "surchargeAmount": null,
           "cardId": "2jppy7kd",
           "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-spend-net-287-cashback75-20261219",
+          "type": "txn",
+          "date": "2026-12-19",
+          "amount": 287,
+          "note": "Gross spend ₹362; ₹75 set off through cashback offer",
+          "category": "Other",
+          "platform": "Cashback offer",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
         }
       ],
       "fee": {
@@ -5815,6 +5829,20 @@
       "surchargeAmount": null,
       "cardId": "2jppy7kd",
       "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-spend-net-287-cashback75-20261219",
+      "type": "txn",
+      "date": "2026-12-19",
+      "amount": 287,
+      "note": "Gross spend ₹362; ₹75 set off through cashback offer",
+      "category": "Other",
+      "platform": "Cashback offer",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
     }
   ],
   "cashback": [
@@ -6267,6 +6295,14 @@
       "amount": 16,
       "date": "2026-12-13",
       "note": "Amazon ICICI cashback applied towards bill repayment"
+    },
+    {
+      "id": "slice-offer-cashback-75-20261219",
+      "type": "cashback",
+      "category": "Other Cashback",
+      "amount": 75,
+      "date": "2026-12-19",
+      "note": "₹75 cashback offer set off against ₹362 Slice spend"
     }
   ],
   "dueBills": [],
