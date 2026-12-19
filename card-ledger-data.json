@@ -649,6 +649,20 @@
           "surchargeAmount": null,
           "cardId": "2jppy7kd",
           "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-petrol-150-20261219",
+          "type": "txn",
+          "date": "2026-12-19",
+          "amount": 150,
+          "note": "Petrol",
+          "category": "Fuel",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
         }
       ],
       "fee": {
@@ -5781,6 +5795,20 @@
       "amount": 40,
       "note": "Parking",
       "category": "Transport",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-petrol-150-20261219",
+      "type": "txn",
+      "date": "2026-12-19",
+      "amount": 150,
+      "note": "Petrol",
+      "category": "Fuel",
       "platform": "",
       "rewardRatePct": null,
       "rewardAmountOverride": null,
