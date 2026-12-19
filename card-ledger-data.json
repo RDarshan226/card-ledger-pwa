@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-15T05:03:39.905Z",
+  "updatedAt": "2026-12-19T07:47:42.477Z",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -629,6 +629,20 @@
           "amount": 870,
           "note": "Paint",
           "category": "Home Improvement",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-parking-40-20261219",
+          "type": "txn",
+          "date": "2026-12-19",
+          "amount": 40,
+          "note": "Parking",
+          "category": "Transport",
           "platform": "",
           "rewardRatePct": null,
           "rewardAmountOverride": null,
@@ -5753,6 +5767,20 @@
       "amount": 870,
       "note": "Paint",
       "category": "Home Improvement",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-parking-40-20261219",
+      "type": "txn",
+      "date": "2026-12-19",
+      "amount": 40,
+      "note": "Parking",
+      "category": "Transport",
       "platform": "",
       "rewardRatePct": null,
       "rewardAmountOverride": null,
