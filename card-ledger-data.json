@@ -740,6 +740,20 @@
           "surchargeAmount": null,
           "cardId": "9af73eeg",
           "card": "AU Ixigo"
+        },
+        {
+          "id": "au-ixigo-cheq-repayment-158-20261219",
+          "type": "repay",
+          "date": "2026-12-19",
+          "amount": 158,
+          "note": "AU Ixigo bill repayment via CheQ",
+          "category": "Card Repayment",
+          "platform": "CheQ",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "9af73eeg",
+          "card": "AU Ixigo"
         }
       ],
       "fee": {
@@ -5843,6 +5857,20 @@
       "surchargeAmount": null,
       "cardId": "2jppy7kd",
       "card": "Slice Credit Card"
+    },
+    {
+      "id": "au-ixigo-cheq-repayment-158-20261219",
+      "type": "repay",
+      "date": "2026-12-19",
+      "amount": 158,
+      "note": "AU Ixigo bill repayment via CheQ",
+      "category": "Card Repayment",
+      "platform": "CheQ",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "9af73eeg",
+      "card": "AU Ixigo"
     }
   ],
   "cashback": [
