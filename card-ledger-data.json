@@ -1025,6 +1025,20 @@
           "category": "Grocery",
           "description": "Amazon Fresh",
           "platform": "Amazon Fresh"
+        },
+        {
+          "id": "amazon-icici-amazon-app-1604-20261220",
+          "type": "txn",
+          "date": "2026-12-20",
+          "amount": 1604,
+          "note": "Amazon app purchase",
+          "category": "Shopping",
+          "platform": "Amazon",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "psw7cqxt",
+          "card": "Amazon ICICI"
         }
       ],
       "fee": {
@@ -5899,6 +5913,20 @@
       "surchargeAmount": null,
       "cardId": "gd3rqdrd",
       "card": "IDFC Power+"
+    },
+    {
+      "id": "amazon-icici-amazon-app-1604-20261220",
+      "type": "txn",
+      "date": "2026-12-20",
+      "amount": 1604,
+      "note": "Amazon app purchase",
+      "category": "Shopping",
+      "platform": "Amazon",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "psw7cqxt",
+      "card": "Amazon ICICI"
     }
   ],
   "cashback": [
