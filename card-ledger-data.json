@@ -260,6 +260,20 @@
           "surchargeAmount": null,
           "cardId": "gd3rqdrd",
           "card": "IDFC Power+"
+        },
+        {
+          "id": "idfc-powerplus-kotak-repayment-674-50-20261220",
+          "type": "repay",
+          "date": "2026-12-20",
+          "amount": 674.5,
+          "note": "IDFC Power+ bill repayment via Kotak app",
+          "category": "Card Repayment",
+          "platform": "Kotak app",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "gd3rqdrd",
+          "card": "IDFC Power+"
         }
       ],
       "fee": {
@@ -5871,6 +5885,20 @@
       "surchargeAmount": null,
       "cardId": "9af73eeg",
       "card": "AU Ixigo"
+    },
+    {
+      "id": "idfc-powerplus-kotak-repayment-674-50-20261220",
+      "type": "repay",
+      "date": "2026-12-20",
+      "amount": 674.5,
+      "note": "IDFC Power+ bill repayment via Kotak app",
+      "category": "Card Repayment",
+      "platform": "Kotak app",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "gd3rqdrd",
+      "card": "IDFC Power+"
     }
   ],
   "cashback": [
@@ -6331,6 +6359,14 @@
       "amount": 75,
       "date": "2026-12-19",
       "note": "₹75 cashback offer set off against ₹362 Slice spend"
+    },
+    {
+      "id": "idfc-powerplus-kotak-cashback-6-75-20261220",
+      "type": "cashback",
+      "category": "Card Repayment Cashback",
+      "amount": 6.75,
+      "date": "2026-12-20",
+      "note": "₹6.75 cashback earned for IDFC Power+ bill payment via Kotak app"
     }
   ],
   "dueBills": [],
