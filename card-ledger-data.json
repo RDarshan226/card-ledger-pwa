@@ -1,7 +1,7 @@
 {
   "version": 4,
   "app": "Card Ledger PWA",
-  "updatedAt": "2026-12-19T07:47:42.477Z",
+  "updatedAt": "2026-12-21T04:07:00.441Z",
   "cards": [
     {
       "id": "8gcl42aa",
@@ -689,6 +689,28 @@
           "rewardRatePct": null,
           "rewardAmountOverride": null,
           "surchargeAmount": null,
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-kotak-repayment-2000-20261221",
+          "type": "repay",
+          "date": "2026-12-21",
+          "amount": 2000,
+          "note": "Slice credit card bill repayment via Kotak app",
+          "category": "Card Repayment",
+          "platform": "Kotak app",
+          "cardId": "2jppy7kd",
+          "card": "Slice Credit Card"
+        },
+        {
+          "id": "slice-cheq-repayment-1847-20261221",
+          "type": "repay",
+          "date": "2026-12-21",
+          "amount": 1847,
+          "note": "Slice credit card bill repayment via CheQ",
+          "category": "Card Repayment",
+          "platform": "CheQ",
           "cardId": "2jppy7kd",
           "card": "Slice Credit Card"
         }
@@ -5927,6 +5949,28 @@
       "surchargeAmount": null,
       "cardId": "psw7cqxt",
       "card": "Amazon ICICI"
+    },
+    {
+      "id": "slice-kotak-repayment-2000-20261221",
+      "type": "repay",
+      "date": "2026-12-21",
+      "amount": 2000,
+      "note": "Slice credit card bill repayment via Kotak app",
+      "category": "Card Repayment",
+      "platform": "Kotak app",
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
+    },
+    {
+      "id": "slice-cheq-repayment-1847-20261221",
+      "type": "repay",
+      "date": "2026-12-21",
+      "amount": 1847,
+      "note": "Slice credit card bill repayment via CheQ",
+      "category": "Card Repayment",
+      "platform": "CheQ",
+      "cardId": "2jppy7kd",
+      "card": "Slice Credit Card"
     }
   ],
   "cashback": [
@@ -6395,6 +6439,14 @@
       "amount": 6.75,
       "date": "2026-12-20",
       "note": "₹6.75 cashback earned for IDFC Power+ bill payment via Kotak app"
+    },
+    {
+      "id": "slice-kotak-cashback-20-20261221",
+      "type": "cashback",
+      "category": "Card Repayment Cashback",
+      "amount": 20,
+      "date": "2026-12-21",
+      "note": "₹20 cashback earned for Slice bill payment via Kotak app"
     }
   ],
   "dueBills": [],
