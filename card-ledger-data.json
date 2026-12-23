@@ -1061,6 +1061,20 @@
           "surchargeAmount": null,
           "cardId": "psw7cqxt",
           "card": "Amazon ICICI"
+        },
+        {
+          "id": "amazon-icici-recharge-100-20261223",
+          "type": "txn",
+          "date": "2026-12-23",
+          "amount": 100,
+          "note": "Recharge",
+          "category": "Bills & Utilities",
+          "platform": "",
+          "rewardRatePct": null,
+          "rewardAmountOverride": null,
+          "surchargeAmount": null,
+          "cardId": "psw7cqxt",
+          "card": "Amazon ICICI"
         }
       ],
       "fee": {
@@ -5971,6 +5985,20 @@
       "platform": "CheQ",
       "cardId": "2jppy7kd",
       "card": "Slice Credit Card"
+    },
+    {
+      "id": "amazon-icici-recharge-100-20261223",
+      "type": "txn",
+      "date": "2026-12-23",
+      "amount": 100,
+      "note": "Recharge",
+      "category": "Bills & Utilities",
+      "platform": "",
+      "rewardRatePct": null,
+      "rewardAmountOverride": null,
+      "surchargeAmount": null,
+      "cardId": "psw7cqxt",
+      "card": "Amazon ICICI"
     }
   ],
   "cashback": [
