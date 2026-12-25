@@ -28,6 +28,12 @@ function setLedgerConnectionStatus(){
     el.textContent=window.__dataUsingFallback?'GitHub fallback · Supabase unavailable':'Supabase connected · GitHub mirrored during stabilisation';
     el.style.color=window.__dataUsingFallback?'#FFB454':'#39FFB6';
   }
+  const splash=document.getElementById('startup-source');
+  if(splash){
+    const fallback=!!window.__dataUsingFallback;
+    splash.textContent=fallback?'DATA SOURCE: GITHUB':'DATA SOURCE: SUPABASE';
+    splash.classList.toggle('github',fallback);
+  }
   const tools=document.querySelector('.pwa-tools');
   if(tools&&!document.getElementById('ledgerSignOut')){
     const b=document.createElement('button');
