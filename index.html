@@ -423,14 +423,15 @@
   <button class="tab-btn" onclick="downloadBackup()">Backup Now</button>
   <button class="tab-btn" onclick="document.getElementById('restoreFile').click()">Restore Backup</button>
   <button class="tab-btn" id="installBtn" onclick="installPWA()" style="display:none">Install App</button>
-  <span id="saveStatus" style="font-size:12px;opacity:.7;margin-left:auto">data source database</span>
+  <span id="saveStatus" style="font-size:12px;opacity:.7;margin-left:auto">Connecting to Supabase…</span>
 </div>
 <div id="app"><div class="loading">opening the ledger…</div></div>
-  <div class="footnote">Card Ledger v205 · Use ＋ Entry for expenses, repayments, cashback and charges. Changes auto-save and refresh the rolling backup.</div>
+  <div class="footnote">Card Ledger v214 · Supabase primary; GitHub dual-sync during stabilisation · Use ＋ Entry for expenses, repayments, cashback and charges. Changes auto-save and refresh the rolling backup.</div>
 </div>
 <div id="toast"></div>
 
-<script src="./data-source.js?v=v205"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./data-source.js?v=v214"></script>
 <script>
 let dueBills = [];
 let backupSeq = 0;
@@ -1362,7 +1363,7 @@ let CARD_MASTER = [
   }
 ];
 
-const APP_VERSION='v213';
+const APP_VERSION='v214';
 function bytesToB64(bytes){return btoa(String.fromCharCode(...bytes));}
 function B64(bytes){return bytesToB64(bytes);}
 function b64(bytes){return bytesToB64(bytes);}
@@ -2555,7 +2556,7 @@ function renderSecureUpdate(){return `
 <div class="panel secure-update-panel">
 <div class="chat-head"><div><div class="chat-kicker">DATA SOURCE</div><div class="tab-heading-row"><h2>☁️ Card Ledger Data</h2></div><div class="sub">The PWA only reads the published data files. Transactions are added and updated from Chat.</div></div><div class="secure-badge">READ ONLY</div></div>
 <div class="chat-section"><div class="chat-section-title"><span class="chat-icon">📄</span><div><strong>Published data files</strong><small>card-ledger-data.json · card-master.json</small></div></div>
-<div class="data-source-status connected">✓ Read-only mode · no token, login or write connection is used by this PWA</div>
+<div class="data-source-status connected">✓ Login protected · Supabase primary · GitHub mirrored by ChatGPT during stabilisation</div>
 <div class="disclaimer">The PWA never writes to the repository. Chat updates the repository data file, and the PWA reads the latest published copy.</div></div>
 </div>`;}
 function updateTransactionEntryFields(){}
