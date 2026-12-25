@@ -400,10 +400,10 @@
 </style>
 </head>
 <body>
-<div id="startup-splash" aria-label="Opening Card Ledger"><img src="./icon-192.svg" alt="Card Ledger"><div class="startup-name">CARD LEDGER</div><div class="startup-version" id="startup-version">v217</div></div>
+<div id="startup-splash" aria-label="Opening Card Ledger"><img src="./icon-192.svg" alt="Card Ledger"><div class="startup-name">CARD LEDGER</div><div class="startup-version" id="startup-version">v218</div></div>
 <div class="margin-rule"></div>
 <div class="wrap">
-  <div class="top-meta"><div class="eyebrow" id="dateline">Card Ledger</div><div class="top-right-status"><div class="top-source-wrap"><span class="app-version" id="app-version">v217</span><span class="top-data-source" id="header-data-source">SUPABASE</span></div></div></div>
+  <div class="top-meta"><div class="eyebrow" id="dateline">Card Ledger</div><div class="top-right-status"><div class="top-source-wrap"><span class="app-version" id="app-version">v218</span><span class="top-data-source" id="header-data-source">SUPABASE</span></div></div></div>
   <div class="main-title-row"><h1 class="glossy-title">Utilisation &amp; Repayments</h1><div class="main-title-actions"><button class="heading-lock" onclick="setTab('secure')" title="data source Data" aria-label="data source Data">📁</button><button class="heading-alerts" onclick="setTab('alerts')" title="Statement Alerts" aria-label="Statement Alerts">💡</button><button class="heading-sync main-sync" onclick="refreshLatestLedgerData()" title="Refresh latest transaction data">↻ Refresh</button></div></div>
   <div class="tabs">
     <button class="tab-btn" id="tab-ledger" onclick="setTab('ledger')">Ledger</button>
@@ -426,12 +426,12 @@
   
 </div>
 <div id="app"><div class="loading">opening the ledger…</div></div>
-  <div class="footnote">Card Ledger v214 · Supabase primary; GitHub dual-sync during stabilisation · Use ＋ Entry for expenses, repayments, cashback and charges. ChatGPT transaction updates are mirrored to Supabase and GitHub during stabilisation.</div>
+  <div class="footnote">Card Ledger v218 · Supabase primary; GitHub dual-sync during stabilisation · Use ＋ Entry for expenses, repayments, cashback and charges. ChatGPT transaction updates are mirrored to Supabase and GitHub during stabilisation.</div>
 </div>
 <div id="toast"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./data-source.js?v=v214"></script>
+<script src="./data-source.js?v=v218"></script>
 <script>
 let dueBills = [];
 let backupSeq = 0;
@@ -1363,7 +1363,7 @@ let CARD_MASTER = [
   }
 ];
 
-const APP_VERSION='v217';
+const APP_VERSION='v218';
 function bytesToB64(bytes){return btoa(String.fromCharCode(...bytes));}
 function B64(bytes){return bytesToB64(bytes);}
 function b64(bytes){return bytesToB64(bytes);}
@@ -2823,7 +2823,7 @@ function renderFees(){
       html+=`<div class="row">
         <div class="row-main" onclick="toggleFeeCard('${c.id}')">
           <div>
-            <div class="row-name">${c.name}<span class="share-tag fee-type-tag">${c.isInsurance?'Insurance':'Credit'}</span></div>
+            <div class="row-name">${c.name}<span class="share-tag fee-type-tag">${c.isInsurance?'Insurance':(['HDFC MoneyBack+','SBI Tata Neu Plus','SBI SimplyClick','IDFC Power+'].includes(c.name)?'Credit':'Debit')}</span></div>
             <div class="row-sub">${last?'Last paid '+last.date+' · '+inr(Number(last.amount)||0):(applicable?'Fee tracked · no payment logged':'No fee tracked yet')}</div>
           </div>
           <div class="row-amts">
