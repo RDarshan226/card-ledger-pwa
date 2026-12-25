@@ -7,6 +7,7 @@ const LEDGER_DATA_FILE='./card-ledger-data.json';
 const SUPABASE_URL='https://jxujyydhwiydfzqiykci.supabase.co';
 const SUPABASE_PUBLISHABLE_KEY='sb_publishable_yJb48MHXPEZhfV1BbC0KRg_cxoEOrxd';
 const SUPABASE_TABLE='card_ledger_data';
+const SUPABASE_ALLOWED_USER_ID='c67c997a-def0-44dd-bf2a-4b39e036f8cf';
 let ledgerSupabase=null;
 let ledgerAuthPromise=null;
 
@@ -93,8 +94,13 @@ async function readGithubFallback(){
 }
 async function readLedgerData(){
   window.__dataLoadFailed=false;window.__dataLoadError='';window.__dataUsingFallback=false;
+  const session=await ensureLedgerSession();
+  if(!session||!session.user||session.user.id!==SUPABASE_ALLOWED_USER_ID){
+    window.__dataLoadFailed=true;
+    window.__dataLoadError='This account is not authorised to access Card Ledger.';
+    throw new Error(window.__dataLoadError);
+  }
   try{
-    const session=await ensureLedgerSession();
     const client=getLedgerSupabase();
     const result=await client.from(SUPABASE_TABLE).select('data,revision,updated_at').eq('user_id',session.user.id).single();
     if(result.error)throw result.error;
@@ -106,10 +112,6 @@ async function readLedgerData(){
     setLedgerConnectionStatus();
     return normaliseLedgerData(result.data.data);
   }catch(error){
-    if(!window.__ledgerAuthReady){
-      window.__dataLoadFailed=true;window.__dataLoadError=error&&error.message?error.message:'Authentication failed.';
-      throw error;
-    }
     try{
       const raw=await readGithubFallback();
       window.__dataUsingFallback=true;window.__dataFeedSource='github-fallback';
