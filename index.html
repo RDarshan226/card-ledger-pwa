@@ -38,7 +38,7 @@
   @media (max-width:640px){ .wrap{ padding:28px 16px 0; } }
 
   .eyebrow{ font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--brass); }
-  .top-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:2px}.app-version{display:inline-flex;align-items:center;padding:5px 9px;border:1px solid rgba(0,229,255,.45);border-radius:999px;background:rgba(0,229,255,.08);color:var(--brass);font:600 10px "IBM Plex Mono",monospace;letter-spacing:.08em;white-space:nowrap;box-shadow:0 0 12px rgba(0,229,255,.10)}@media(max-width:520px){.app-version{font-size:9px;padding:4px 7px}}\n  h1{ font-family:'Fraunces', serif; font-weight:600; font-size:38px; margin:4px 0 18px; letter-spacing:-0.01em;
+  .top-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:2px}.top-right-status{display:flex;align-items:center;gap:8px;margin-left:auto}.top-source-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:3px}.top-data-source{font:600 8px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#39FFB6;text-shadow:0 0 8px rgba(57,255,182,.25)}.top-data-source.github{color:#FFB454;text-shadow:0 0 8px rgba(255,180,84,.25)}.ledger-signout{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;padding:0;border-radius:9px;cursor:pointer;background:linear-gradient(135deg,#172231,#26364A)!important;color:#DDF8FF!important;border:1px solid rgba(0,207,255,.35)!important;box-shadow:0 0 10px rgba(0,191,255,.16)!important}.ledger-signout svg{width:17px;height:17px;display:block}.app-version{display:inline-flex;align-items:center;padding:5px 9px;border:1px solid rgba(0,229,255,.45);border-radius:999px;background:rgba(0,229,255,.08);color:var(--brass);font:600 10px "IBM Plex Mono",monospace;letter-spacing:.08em;white-space:nowrap;box-shadow:0 0 12px rgba(0,229,255,.10)}@media(max-width:520px){.app-version{font-size:9px;padding:4px 7px}}\n  h1{ font-family:'Fraunces', serif; font-weight:600; font-size:38px; margin:4px 0 18px; letter-spacing:-0.01em;
     background:linear-gradient(100deg, var(--ink) 30%, var(--brass) 65%, var(--gold) 90%);
     -webkit-background-clip:text; background-clip:text; color:transparent; width:fit-content;
   }
@@ -396,14 +396,14 @@
 }
 .main-title-actions{display:flex;align-items:center;justify-content:flex-end;gap:7px;margin-left:auto;flex:0 0 auto}.heading-lock,.heading-alerts{width:36px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line-soft);border-radius:10px;background:var(--paper-card);color:var(--ink);font-size:17px;line-height:1;cursor:pointer;box-shadow:0 0 10px rgba(0,220,255,.12);padding:0}.heading-lock:hover,.heading-alerts:hover{border-color:var(--brass);transform:translateY(-1px)}.secure-update-panel .chat-actions{display:flex;gap:8px;flex-wrap:wrap}.secure-update-panel .dataSource-actions{display:flex;gap:8px;flex-wrap:wrap}
 .main-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.main-title-row .glossy-title{margin:0}.main-sync{position:static;flex:0 0 auto}@media(max-width:520px){.main-title-row .glossy-title{font-size:30px;line-height:1.1}.heading-lock,.heading-alerts{width:34px;height:32px;font-size:16px}.main-sync{padding:6px 8px;font-size:9px}}.tab-heading-row h2{margin:0}.heading-sync{flex:0 0 auto;border:1px solid rgba(0,207,255,.55);background:linear-gradient(135deg,#00CFFF,#007BFF);color:#fff;border-radius:7px;padding:6px 10px;font:600 10px 'IBM Plex Mono',monospace;cursor:pointer;box-shadow:0 0 10px rgba(0,191,255,.2)}.heading-sync:hover{background:linear-gradient(135deg,#19D8FF,#0088FF)}@media(max-width:520px){.heading-sync{padding:6px 8px;font-size:9px}.main-sync{padding:6px 8px;font-size:9px}}
-.startup-splash-placeholder{display:none}.startup-source{margin-top:12px;padding:7px 12px;border:1px solid rgba(0,207,255,.38);border-radius:999px;background:rgba(0,207,255,.08);color:#B9F7FF;font:600 10px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-align:center;box-shadow:0 0 14px rgba(0,207,255,.12)}.startup-source.github{color:#FFD18A;border-color:rgba(255,180,84,.5);background:rgba(255,180,84,.08)}.startup-name{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.22em;color:#fff;text-shadow:0 0 10px rgba(0,207,255,.65)}#startup-splash{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#070B12;transition:opacity .25s ease,visibility .25s ease}#startup-splash img{width:210px;height:210px;object-fit:contain;filter:drop-shadow(0 0 28px rgba(0,207,255,.45));animation:splash-pop .65s cubic-bezier(.17,.89,.32,1.28) both}#startup-splash.hide{opacity:0;visibility:hidden;pointer-events:none}@keyframes splash-pop{0%{transform:scale(.45);opacity:0}55%{transform:scale(1.12);opacity:1}78%{transform:scale(.97)}100%{transform:scale(1)}}@media(max-width:520px){#startup-splash img{width:220px;height:220px}}@media(prefers-reduced-motion:reduce){#startup-splash img{animation:none;opacity:1;transform:none}}
+.startup-splash-placeholder{display:none}.startup-name{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.22em;color:#fff;text-shadow:0 0 10px rgba(0,207,255,.65)}#startup-splash{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#070B12;transition:opacity .25s ease,visibility .25s ease}#startup-splash img{width:210px;height:210px;object-fit:contain;filter:drop-shadow(0 0 28px rgba(0,207,255,.45));animation:splash-pop .65s cubic-bezier(.17,.89,.32,1.28) both}#startup-splash.hide{opacity:0;visibility:hidden;pointer-events:none}@keyframes splash-pop{0%{transform:scale(.45);opacity:0}55%{transform:scale(1.12);opacity:1}78%{transform:scale(.97)}100%{transform:scale(1)}}@media(max-width:520px){#startup-splash img{width:220px;height:220px}}@media(prefers-reduced-motion:reduce){#startup-splash img{animation:none;opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div id="startup-splash" aria-label="Opening Card Ledger"><img src="./icon-192.svg" alt="Card Ledger"><div class="startup-name">CARD LEDGER</div><div class="startup-version" id="startup-version">v216</div><div class="startup-source" id="startup-source">CHECKING DATA SOURCE…</div></div>
+<div id="startup-splash" aria-label="Opening Card Ledger"><img src="./icon-192.svg" alt="Card Ledger"><div class="startup-name">CARD LEDGER</div><div class="startup-version" id="startup-version">v217</div></div>
 <div class="margin-rule"></div>
 <div class="wrap">
-  <div class="top-meta"><div class="eyebrow" id="dateline">Card Ledger</div><span class="app-version" id="app-version">v216</span></div>
+  <div class="top-meta"><div class="eyebrow" id="dateline">Card Ledger</div><div class="top-right-status"><div class="top-source-wrap"><span class="app-version" id="app-version">v217</span><span class="top-data-source" id="header-data-source">SUPABASE</span></div></div></div>
   <div class="main-title-row"><h1 class="glossy-title">Utilisation &amp; Repayments</h1><div class="main-title-actions"><button class="heading-lock" onclick="setTab('secure')" title="data source Data" aria-label="data source Data">📁</button><button class="heading-alerts" onclick="setTab('alerts')" title="Statement Alerts" aria-label="Statement Alerts">💡</button><button class="heading-sync main-sync" onclick="refreshLatestLedgerData()" title="Refresh latest transaction data">↻ Refresh</button></div></div>
   <div class="tabs">
     <button class="tab-btn" id="tab-ledger" onclick="setTab('ledger')">Ledger</button>
@@ -423,7 +423,7 @@
   <button class="tab-btn" onclick="downloadBackup()">Backup Now</button>
   <button class="tab-btn" onclick="document.getElementById('restoreFile').click()">Restore Backup</button>
   <button class="tab-btn" id="installBtn" onclick="installPWA()" style="display:none">Install App</button>
-  <span id="saveStatus" style="font-size:12px;opacity:.7;margin-left:auto">Connecting to Supabase…</span>
+  
 </div>
 <div id="app"><div class="loading">opening the ledger…</div></div>
   <div class="footnote">Card Ledger v214 · Supabase primary; GitHub dual-sync during stabilisation · Use ＋ Entry for expenses, repayments, cashback and charges. ChatGPT transaction updates are mirrored to Supabase and GitHub during stabilisation.</div>
@@ -1363,7 +1363,7 @@ let CARD_MASTER = [
   }
 ];
 
-const APP_VERSION='v216';
+const APP_VERSION='v217';
 function bytesToB64(bytes){return btoa(String.fromCharCode(...bytes));}
 function B64(bytes){return bytesToB64(bytes);}
 function b64(bytes){return bytesToB64(bytes);}
