@@ -23,26 +23,23 @@ function getLedgerSupabase(){
   return ledgerSupabase;
 }
 function setLedgerConnectionStatus(){
-  const el=document.getElementById('saveStatus');
-  if(el){
-    el.textContent=window.__dataUsingFallback?'GitHub fallback · Supabase unavailable':'Supabase connected · GitHub mirrored during stabilisation';
-    el.style.color=window.__dataUsingFallback?'#FFB454':'#39FFB6';
+  const source=document.getElementById('header-data-source');
+  const fallback=!!window.__dataUsingFallback;
+  if(source){
+    source.textContent=fallback?'GITHUB':'SUPABASE';
+    source.classList.toggle('github',fallback);
   }
-  const splash=document.getElementById('startup-source');
-  if(splash){
-    const fallback=!!window.__dataUsingFallback;
-    splash.textContent=fallback?'DATA SOURCE: GITHUB':'DATA SOURCE: SUPABASE';
-    splash.classList.toggle('github',fallback);
-  }
-  const tools=document.querySelector('.pwa-tools');
-  if(tools&&!document.getElementById('ledgerSignOut')){
+  const top=document.querySelector('.top-right-status');
+  if(top&&!document.getElementById('ledgerSignOut')){
     const b=document.createElement('button');
-    b.id='ledgerSignOut';b.className='tab-btn';b.type='button';b.textContent='Sign out';
+    b.id='ledgerSignOut';b.className='ledger-signout';b.type='button';
+    b.title='Sign out';b.setAttribute('aria-label','Sign out');
+    b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>';
     b.addEventListener('click',async()=>{
       try{await getLedgerSupabase().auth.signOut();}catch(e){console.error('Sign out failed',e);}
       window.__ledgerAuthReady=false;location.reload();
     });
-    tools.appendChild(b);
+    top.appendChild(b);
   }
 }
 function showLedgerLogin(message){
