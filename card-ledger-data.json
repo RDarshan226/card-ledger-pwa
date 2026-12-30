@@ -760,6 +760,20 @@
           "rewardRatePct": null,
           "surchargeAmount": null,
           "rewardAmountOverride": null
+        },
+        {
+          "id": "slice-wheat-729-20261230",
+          "card": "Slice Credit Card",
+          "date": "2026-12-30",
+          "note": "Wheat",
+          "type": "txn",
+          "amount": 729,
+          "cardId": "2jppy7kd",
+          "category": "Groceries",
+          "platform": "",
+          "rewardRatePct": null,
+          "surchargeAmount": null,
+          "rewardAmountOverride": null
         }
       ],
       "feeOnly": false,
@@ -6530,7 +6544,7 @@
     }
   ],
   "dueBills": [],
-  "updatedAt": "2026-12-29T06:02:00.000Z",
+  "updatedAt": "2026-12-30T13:59:00.000Z",
   "deletedEntryIds": [],
   "removedCardNames": [],
   "recurringPayments": [],
