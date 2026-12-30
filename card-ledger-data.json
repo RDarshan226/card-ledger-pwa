@@ -1122,6 +1122,20 @@
           "rewardRatePct": null,
           "surchargeAmount": null,
           "rewardAmountOverride": null
+        },
+        {
+          "id": "amazon-icici-amazon-fresh-149-20261230",
+          "card": "Amazon ICICI",
+          "date": "2026-12-30",
+          "note": "Amazon Fresh",
+          "type": "txn",
+          "amount": 149,
+          "cardId": "psw7cqxt",
+          "category": "Groceries",
+          "platform": "Amazon Fresh",
+          "rewardRatePct": null,
+          "surchargeAmount": null,
+          "rewardAmountOverride": null
         }
       ],
       "feeOnly": false,
