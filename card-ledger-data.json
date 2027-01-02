@@ -1150,6 +1150,20 @@
           "rewardRatePct": null,
           "surchargeAmount": null,
           "rewardAmountOverride": null
+        },
+        {
+          "id": "amazon-icici-amazon-fresh-260-20270102",
+          "card": "Amazon ICICI",
+          "date": "2027-01-02",
+          "note": "Amazon Fresh purchase",
+          "type": "txn",
+          "amount": 260,
+          "cardId": "psw7cqxt",
+          "category": "Groceries",
+          "platform": "Amazon Fresh",
+          "rewardRatePct": null,
+          "surchargeAmount": null,
+          "rewardAmountOverride": null
         }
       ],
       "feeOnly": false,
@@ -6544,7 +6558,7 @@
     }
   ],
   "dueBills": [],
-  "updatedAt": "2026-12-30T13:59:00.000Z",
+  "updatedAt": "2027-01-02T06:25:00.000Z",
   "deletedEntryIds": [],
   "removedCardNames": [],
   "recurringPayments": [],
